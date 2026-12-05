@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.9.0](https://github.com/super-maps-pointer/maps/compare/v1.8.0...v1.9.0) (2026-12-05)
+
+
+### Features
+
+* test the game through a pure Run module and bring back the Projection change ([#58](https://github.com/super-maps-pointer/maps/issues/58)) ([914fbd1](https://github.com/super-maps-pointer/maps/commit/914fbd171087333082a2329e02758ec43c6d8c0a))
+
+
+### Bug Fixes
+
+* fit the game screen on phones and fix hydration errors ([#60](https://github.com/super-maps-pointer/maps/issues/60)) ([fc30f53](https://github.com/super-maps-pointer/maps/commit/fc30f530c352e71993239335acf4046f3dba85dc))
+
 ## [1.8.0](https://github.com/super-maps-pointer/maps/compare/v1.7.0...v1.8.0) (2026-11-20)
 
 
